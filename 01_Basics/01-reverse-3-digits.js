@@ -1,24 +1,24 @@
 // Reverse a 3-digit number using operators only.
 
-// Method 1 : without loop (manually repetition)
+// Solution 1: Basic Logic/without loop (manually repetition)
 
-// var num = 431;
-// var rev = 0;
-// var rem = num % 10;
-// var rev = rev * 10 + rem;
-// num = Math.floor(num / 10);
+var num = 431;
+var rev = 0;
+var rem = num % 10;
+var rev = rev * 10 + rem;
+num = Math.floor(num / 10);
 
-// var rem = num % 10;
-// var rev = rev * 10 + rem;
-// num = Math.floor(num / 10);
+var rem = num % 10;
+var rev = rev * 10 + rem;
+num = Math.floor(num / 10);
 
-// var rem = num % 10;
-// var rev = rev * 10 + rem;
-// num = Math.floor(num / 10);
+var rem = num % 10;
+var rev = rev * 10 + rem;
+num = Math.floor(num / 10);
 
-// console.log(rev);
+console.log(rev);
 
-// Method 2
+// Solution 2: Optimized Logic
 
 let num = 431;
 let last = num % 10;
